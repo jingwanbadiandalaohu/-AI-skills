@@ -1,0 +1,7 @@
+device STM32H750VB
+si SWD
+speed 4000
+loadfile D:\1_Work\2.Sino_Project\9_Surface_Panel\03_Software\Surface_Controller\project\usr\build\output\Template.elf
+r
+g
+exit
